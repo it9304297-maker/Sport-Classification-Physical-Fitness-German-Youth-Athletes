@@ -28,8 +28,8 @@ Lesinski, M., Schmelcher, A., Herz, M., Puta, C., Gabriel, H., Arampatzis, A., L
 | [04](experiments/04_sport_selection) | 選定運動：手球、柔道、獨木舟、游泳、排球（5 種、10 組配對） | 完成 |
 | [05](experiments/05_feature_differences) | 五種運動間差異最大的項目（描述統計） | 完成 |
 | [06](experiments/06_all_18_sports) | 18 種運動全部納入的差異分析（153 組配對） | 完成 |
-| 07 | 依 Lee 等人方法：六種模型、隨機搜尋調參、5 折交叉驗證 | 待執行 |
-| 08 | SHAP 前三項關鍵指標與運動相似度熱圖 | 待執行 |
+| [07](experiments/07_lee_six_models) | 依 Lee 等人方法：六種模型、調參、SHAP 前三項、相似度熱圖 | 完成 |
+| 08 | 多個隨機種子檢查結果穩定性 | 待執行 |
 | 09 | 男女分開分析與比較 | 待執行 |
 
 ## 重現步驟
@@ -43,6 +43,7 @@ python experiments/03_xgboost_baseline/run.py
 python experiments/04_sport_selection/run.py
 python experiments/05_feature_differences/run.py
 python experiments/06_all_18_sports/run.py
+python experiments/07_lee_six_models/run.py
 ```
 
 執行環境：Python 3.13，套件版本見 `requirements.txt`。所有指令都從 repo 根目錄執行。

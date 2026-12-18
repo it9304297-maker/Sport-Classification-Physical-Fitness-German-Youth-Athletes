@@ -6,3 +6,4 @@ imbalanced-learn==0.14.2
 xgboost==3.4.1
 shap==0.54.1
 openpyxl==3.1.5
+matplotlib==3.11.2

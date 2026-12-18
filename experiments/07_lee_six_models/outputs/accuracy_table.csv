@@ -1,0 +1,12 @@
+﻿pair,LR,SVM,ElasticNet,ANN,RF,XGBoost
+canoe vs swimming,96.15,88.46,88.46,84.62,73.08,80.77
+canoe vs volleyball,95.65,95.65,95.65,100.0,100.0,95.65
+handball vs canoe,86.11,88.89,83.33,86.11,83.33,83.33
+handball vs judo,75.61,75.61,75.61,75.61,85.37,78.05
+handball vs swimming,91.67,100.0,94.44,97.22,94.44,97.22
+handball vs volleyball,78.79,81.82,75.76,84.85,84.85,81.82
+judo vs canoe,80.65,70.97,74.19,77.42,61.29,67.74
+judo vs swimming,93.55,93.55,93.55,93.55,87.1,87.1
+judo vs volleyball,100.0,100.0,100.0,96.43,100.0,100.0
+swimming vs volleyball,95.65,91.3,95.65,91.3,91.3,95.65
+mean,89.38,88.62,87.66,88.71,86.08,86.73
