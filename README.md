@@ -62,4 +62,10 @@ python experiments/04_sport_selection/run.py
 
 ## 參考文獻
 
+資料來源：
+
+Lesinski, M., Schmelcher, A., Herz, M., Puta, C., Gabriel, H., Arampatzis, A., Laube, G., Büsch, D., & Granacher, U. (2020). Maturation-, age-, and sex-specific anthropometric and physical fitness percentiles of German elite young athletes. *PLOS ONE, 15*(8), e0237423. https://doi.org/10.1371/journal.pone.0237423
+
+方法來源：
+
 Lee, Y.-H., Chang, J., Lee, J.-E., Jung, Y.-S., Lee, D., & Lee, H.-S. (2024). Essential elements of physical fitness analysis in male adolescent athletes using machine learning. *PLOS ONE, 19*(4), e0298870. https://doi.org/10.1371/journal.pone.0298870
