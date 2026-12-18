@@ -1,0 +1,61 @@
+﻿pair,model,params
+handball vs judo,LR,{'C': np.float64(0.420516)}
+handball vs judo,SVM,"{'C': np.float64(1.906997), 'gamma': np.float64(0.843101)}"
+handball vs judo,ElasticNet,"{'C': np.float64(1.01292), 'l1_ratio': np.float64(0.708073)}"
+handball vs judo,ANN,"{'alpha': np.float64(0.013145), 'hidden_layer_sizes': (64, 32), 'learning_rate_init': np.float64(0.000205)}"
+handball vs judo,RF,"{'max_depth': 8, 'max_features': 'sqrt', 'min_samples_leaf': 3, 'n_estimators': 171}"
+handball vs judo,XGBoost,"{'colsample_bytree': np.float64(0.91407), 'learning_rate': np.float64(0.019722), 'max_depth': 8, 'n_estimators': 293, 'subsample': np.float64(0.836966)}"
+handball vs canoe,LR,{'C': np.float64(0.916374)}
+handball vs canoe,SVM,"{'C': np.float64(1.906997), 'gamma': np.float64(0.843101)}"
+handball vs canoe,ElasticNet,"{'C': np.float64(0.976113), 'l1_ratio': np.float64(0.921874)}"
+handball vs canoe,ANN,"{'alpha': np.float64(1e-05), 'hidden_layer_sizes': (32, 16), 'learning_rate_init': np.float64(0.000233)}"
+handball vs canoe,RF,"{'max_depth': 5, 'max_features': None, 'min_samples_leaf': 5, 'n_estimators': 199}"
+handball vs canoe,XGBoost,"{'colsample_bytree': np.float64(0.702427), 'learning_rate': np.float64(0.011474), 'max_depth': 8, 'n_estimators': 64, 'subsample': np.float64(0.644356)}"
+handball vs swimming,LR,{'C': np.float64(14.528247)}
+handball vs swimming,SVM,"{'C': np.float64(10.129198), 'gamma': np.float64(0.347027)}"
+handball vs swimming,ElasticNet,"{'C': np.float64(4.570563), 'l1_ratio': np.float64(0.598658)}"
+handball vs swimming,ANN,"{'alpha': np.float64(1.5e-05), 'hidden_layer_sizes': (32, 16), 'learning_rate_init': np.float64(0.00054)}"
+handball vs swimming,RF,"{'max_depth': 3, 'max_features': None, 'min_samples_leaf': 3, 'n_estimators': 463}"
+handball vs swimming,XGBoost,"{'colsample_bytree': np.float64(0.749816), 'learning_rate': np.float64(0.2537), 'max_depth': 4, 'n_estimators': 121, 'subsample': np.float64(0.839463)}"
+handball vs volleyball,LR,{'C': np.float64(1.146211)}
+handball vs volleyball,SVM,"{'C': np.float64(145.282466), 'gamma': np.float64(0.001153)}"
+handball vs volleyball,ElasticNet,"{'C': np.float64(1.01292), 'l1_ratio': np.float64(0.708073)}"
+handball vs volleyball,ANN,"{'alpha': np.float64(0.000216), 'hidden_layer_sizes': (64,), 'learning_rate_init': np.float64(0.00011)}"
+handball vs volleyball,RF,"{'max_depth': 12, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'n_estimators': 426}"
+handball vs volleyball,XGBoost,"{'colsample_bytree': np.float64(0.83916), 'learning_rate': np.float64(0.229996), 'max_depth': 7, 'n_estimators': 264, 'subsample': np.float64(0.808334)}"
+judo vs canoe,LR,{'C': np.float64(1.146211)}
+judo vs canoe,SVM,"{'C': np.float64(10.129198), 'gamma': np.float64(0.347027)}"
+judo vs canoe,ElasticNet,"{'C': np.float64(1.01292), 'l1_ratio': np.float64(0.708073)}"
+judo vs canoe,ANN,"{'alpha': np.float64(0.000315), 'hidden_layer_sizes': (64, 32), 'learning_rate_init': np.float64(0.000233)}"
+judo vs canoe,RF,"{'max_depth': 12, 'max_features': 'log2', 'min_samples_leaf': 2, 'n_estimators': 140}"
+judo vs canoe,XGBoost,"{'colsample_bytree': np.float64(0.775735), 'learning_rate': np.float64(0.019859), 'max_depth': 8, 'n_estimators': 290, 'subsample': np.float64(0.725742)}"
+judo vs swimming,LR,{'C': np.float64(4.570563)}
+judo vs swimming,SVM,"{'C': np.float64(26.37334), 'gamma': np.float64(0.015877)}"
+judo vs swimming,ElasticNet,"{'C': np.float64(4.570563), 'l1_ratio': np.float64(0.598658)}"
+judo vs swimming,ANN,"{'alpha': np.float64(8.4e-05), 'hidden_layer_sizes': (32, 16), 'learning_rate_init': np.float64(0.000759)}"
+judo vs swimming,RF,"{'max_depth': 8, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'n_estimators': 559}"
+judo vs swimming,XGBoost,"{'colsample_bytree': np.float64(0.952187), 'learning_rate': np.float64(0.083608), 'max_depth': 7, 'n_estimators': 490, 'subsample': np.float64(0.642198)}"
+judo vs volleyball,LR,{'C': np.float64(4.570563)}
+judo vs volleyball,SVM,"{'C': np.float64(26.37334), 'gamma': np.float64(0.015877)}"
+judo vs volleyball,ElasticNet,"{'C': np.float64(0.976113), 'l1_ratio': np.float64(0.921874)}"
+judo vs volleyball,ANN,"{'alpha': np.float64(0.000315), 'hidden_layer_sizes': (64, 32), 'learning_rate_init': np.float64(0.000233)}"
+judo vs volleyball,RF,"{'max_depth': 8, 'max_features': 'sqrt', 'min_samples_leaf': 3, 'n_estimators': 171}"
+judo vs volleyball,XGBoost,"{'colsample_bytree': np.float64(0.8347), 'learning_rate': np.float64(0.266563), 'max_depth': 5, 'n_estimators': 429, 'subsample': np.float64(0.7104)}"
+canoe vs swimming,LR,{'C': np.float64(0.984674)}
+canoe vs swimming,SVM,"{'C': np.float64(45.705631), 'gamma': np.float64(0.098467)}"
+canoe vs swimming,ElasticNet,"{'C': np.float64(4.570563), 'l1_ratio': np.float64(0.598658)}"
+canoe vs swimming,ANN,"{'alpha': np.float64(1.1e-05), 'hidden_layer_sizes': (16,), 'learning_rate_init': np.float64(0.008536)}"
+canoe vs swimming,RF,"{'max_depth': 12, 'max_features': None, 'min_samples_leaf': 2, 'n_estimators': 317}"
+canoe vs swimming,XGBoost,"{'colsample_bytree': np.float64(0.987834), 'learning_rate': np.float64(0.139626), 'max_depth': 3, 'n_estimators': 251, 'subsample': np.float64(0.957931)}"
+canoe vs volleyball,LR,{'C': np.float64(4.570563)}
+canoe vs volleyball,SVM,"{'C': np.float64(26.37334), 'gamma': np.float64(0.015877)}"
+canoe vs volleyball,ElasticNet,"{'C': np.float64(14.528247), 'l1_ratio': np.float64(0.212339)}"
+canoe vs volleyball,ANN,"{'alpha': np.float64(0.000216), 'hidden_layer_sizes': (64,), 'learning_rate_init': np.float64(0.00011)}"
+canoe vs volleyball,RF,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 3, 'n_estimators': 158}"
+canoe vs volleyball,XGBoost,"{'colsample_bytree': np.float64(0.724684), 'learning_rate': np.float64(0.058641), 'max_depth': 3, 'n_estimators': 309, 'subsample': np.float64(0.673942)}"
+swimming vs volleyball,LR,{'C': np.float64(56.698495)}
+swimming vs volleyball,SVM,"{'C': np.float64(26.37334), 'gamma': np.float64(0.015877)}"
+swimming vs volleyball,ElasticNet,"{'C': np.float64(67.322489), 'l1_ratio': np.float64(0.808397)}"
+swimming vs volleyball,ANN,"{'alpha': np.float64(0.000315), 'hidden_layer_sizes': (64, 32), 'learning_rate_init': np.float64(0.000233)}"
+swimming vs volleyball,RF,"{'max_depth': 8, 'max_features': 'sqrt', 'min_samples_leaf': 3, 'n_estimators': 171}"
+swimming vs volleyball,XGBoost,"{'colsample_bytree': np.float64(0.979554), 'learning_rate': np.float64(0.266904), 'max_depth': 3, 'n_estimators': 314, 'subsample': np.float64(0.606387)}"

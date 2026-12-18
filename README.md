@@ -29,8 +29,9 @@ Lesinski, M., Schmelcher, A., Herz, M., Puta, C., Gabriel, H., Arampatzis, A., L
 | [05](experiments/05_feature_differences) | 五種運動間差異最大的項目（描述統計） | 完成 |
 | [06](experiments/06_all_18_sports) | 18 種運動全部納入的差異分析（153 組配對） | 完成 |
 | [07](experiments/07_lee_six_models) | 依 Lee 等人方法：六種模型、調參、SHAP 前三項、相似度熱圖 | 完成 |
-| 08 | 多個隨機種子檢查結果穩定性 | 待執行 |
-| 09 | 男女分開分析與比較 | 待執行 |
+| [08](experiments/08_lee_six_models_12_items) | 同實驗 07，10 組統一使用 12 項（不含握力） | 完成 |
+| 09 | 多個隨機種子檢查結果穩定性 | 待執行 |
+| 10 | 男女分開分析與比較 | 待執行 |
 
 ## 重現步驟
 
@@ -44,6 +45,7 @@ python experiments/04_sport_selection/run.py
 python experiments/05_feature_differences/run.py
 python experiments/06_all_18_sports/run.py
 python experiments/07_lee_six_models/run.py
+python experiments/08_lee_six_models_12_items/run.py
 ```
 
 執行環境：Python 3.13，套件版本見 `requirements.txt`。所有指令都從 repo 根目錄執行。

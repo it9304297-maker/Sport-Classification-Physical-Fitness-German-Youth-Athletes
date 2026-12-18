@@ -1,0 +1,11 @@
+﻿pair,top3_shap
+canoe vs swimming,"YBT_pl_mean, Bourban, T_test"
+canoe vs volleyball,"height_cm, YBT_pm_mean, body_mass"
+handball vs canoe,"T_test, body_mass, BMI"
+handball vs judo,"height_cm, T_test, DJ"
+handball vs swimming,"T_test, Bourban, DJ"
+handball vs volleyball,"YBT_ant_mean, YBT_pm_mean, body_mass"
+judo vs canoe,"BMI, T_test, YBT_pl_mean"
+judo vs swimming,"T_test, Bourban, YBT_pm_mean"
+judo vs volleyball,"height_cm, Bourban, DJ_PI"
+swimming vs volleyball,"height_cm, T_test, Bourban"

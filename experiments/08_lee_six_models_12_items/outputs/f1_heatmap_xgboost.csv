@@ -1,0 +1,6 @@
+﻿,handball,judo,canoe,swimming,volleyball
+handball,,0.799,0.856,0.942,0.785
+judo,0.799,,0.631,0.934,1.0
+canoe,0.856,0.631,,0.69,0.955
+swimming,0.942,0.934,0.69,,0.956
+volleyball,0.785,1.0,0.955,0.956,

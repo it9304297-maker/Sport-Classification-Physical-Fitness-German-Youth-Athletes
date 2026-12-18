@@ -1,0 +1,82 @@
+# run: 2026-12-18T05:51Z | python 3.13.18
+done handball vs judo (12 items) 41s
+done handball vs canoe (12 items) 80s
+done handball vs swimming (12 items) 117s
+done handball vs volleyball (12 items) 155s
+done judo vs canoe (12 items) 193s
+done judo vs swimming (12 items) 229s
+done judo vs volleyball (12 items) 264s
+done canoe vs swimming (12 items) 298s
+done canoe vs volleyball (12 items) 330s
+done swimming vs volleyball (12 items) 360s
+
+Test accuracy (%)
+ model                       LR     SVM  ElasticNet     ANN      RF  XGBoost
+pair                                                                       
+canoe vs swimming        96.15   80.77       88.46   69.23   73.08    69.23
+canoe vs volleyball      95.65   95.65       95.65  100.00  100.00    95.65
+handball vs canoe        86.11   86.11       86.11   91.67   83.33    86.11
+handball vs judo         73.17   80.49       75.61   78.05   80.49    80.49
+handball vs swimming     94.44  100.00       97.22   91.67   94.44    94.44
+handball vs volleyball   78.79   81.82       75.76   84.85   84.85    81.82
+judo vs canoe            77.42   70.97       77.42   74.19   58.06    64.52
+judo vs swimming         93.55   93.55       93.55   93.55   87.10    93.55
+judo vs volleyball      100.00  100.00      100.00   96.43  100.00   100.00
+swimming vs volleyball   95.65   91.30       95.65   91.30   91.30    95.65
+mean                     89.09   88.07       88.54   87.09   85.26    86.15
+
+Test macro F1
+ model                      LR    SVM  ElasticNet    ANN     RF  XGBoost
+pair                                                                   
+canoe vs swimming       0.961  0.805       0.883  0.692  0.730    0.690
+canoe vs volleyball     0.955  0.956       0.955  1.000  1.000    0.955
+handball vs canoe       0.856  0.852       0.856  0.908  0.829    0.856
+handball vs judo        0.729  0.799       0.752  0.776  0.795    0.799
+handball vs swimming    0.942  1.000       0.970  0.913  0.942    0.942
+handball vs volleyball  0.756  0.785       0.713  0.825  0.825    0.785
+judo vs canoe           0.765  0.698       0.770  0.735  0.564    0.631
+judo vs swimming        0.934  0.934       0.934  0.934  0.868    0.934
+judo vs volleyball      1.000  1.000       1.000  0.960  1.000    1.000
+swimming vs volleyball  0.956  0.913       0.956  0.913  0.913    0.956
+mean                    0.885  0.874       0.879  0.866  0.847    0.855
+
+Majority baseline (%)
+ pair
+handball vs judo          56.10
+handball vs canoe         63.89
+handball vs swimming      63.89
+handball vs volleyball    69.70
+judo vs canoe             58.06
+judo vs swimming          58.06
+judo vs volleyball        64.29
+canoe vs swimming         50.00
+canoe vs volleyball       56.52
+swimming vs volleyball    56.52
+
+XGBoost SHAP top 3
+                   pair                            top3_shap
+     canoe vs swimming         YBT_pl_mean, Bourban, T_test
+   canoe vs volleyball    height_cm, YBT_pm_mean, body_mass
+     handball vs canoe               T_test, body_mass, BMI
+      handball vs judo                height_cm, T_test, DJ
+  handball vs swimming                  T_test, Bourban, DJ
+handball vs volleyball YBT_ant_mean, YBT_pm_mean, body_mass
+         judo vs canoe             BMI, T_test, YBT_pl_mean
+      judo vs swimming         T_test, Bourban, YBT_pm_mean
+    judo vs volleyball            height_cm, Bourban, DJ_PI
+swimming vs volleyball           height_cm, T_test, Bourban
+
+items in a top-3 (count over 10 pairs)
+ feature
+T_test          7
+Bourban         5
+height_cm       4
+body_mass       3
+YBT_pm_mean     3
+DJ              2
+BMI             2
+YBT_pl_mean     2
+YBT_ant_mean    1
+DJ_PI           1
+
+total time 361s
