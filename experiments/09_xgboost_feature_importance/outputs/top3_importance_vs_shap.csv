@@ -1,0 +1,11 @@
+﻿pair,top3_importance,top3_shap,n_same_in_top3,same_top1
+handball vs judo,"T_test, height_cm, sitting_height","height_cm, T_test, DJ",2,False
+handball vs canoe,"T_test, body_mass, YBT_pm_mean","T_test, body_mass, BMI",2,True
+handball vs swimming,"body_mass, T_test, DJ_PI","T_test, Bourban, DJ",1,False
+handball vs volleyball,"body_mass, YBT_pm_mean, Bourban","YBT_ant_mean, YBT_pm_mean, body_mass",2,False
+judo vs canoe,"BMI, T_test, YBT_pm_mean","BMI, T_test, YBT_pl_mean",2,True
+judo vs swimming,"Bourban, T_test, YBT_pl_mean","T_test, Bourban, YBT_pm_mean",2,False
+judo vs volleyball,"height_cm, DJ_PI, body_mass","height_cm, Bourban, DJ_PI",2,True
+canoe vs swimming,"YBT_pl_mean, Bourban, T_test","YBT_pl_mean, Bourban, T_test",3,True
+canoe vs volleyball,"height_cm, body_mass, YBT_pm_mean","height_cm, YBT_pm_mean, body_mass",3,True
+swimming vs volleyball,"body_mass, height_cm, T_test","height_cm, T_test, Bourban",2,False

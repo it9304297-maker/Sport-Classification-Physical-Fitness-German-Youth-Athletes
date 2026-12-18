@@ -1,0 +1,12 @@
+﻿feature,importance_top3,shap_top3
+T_test,7,7
+body_mass,6,3
+height_cm,4,4
+YBT_pm_mean,4,3
+Bourban,3,5
+YBT_pl_mean,2,2
+DJ_PI,2,1
+BMI,1,2
+sitting_height,1,0
+DJ,0,2
+YBT_ant_mean,0,1
