@@ -1,0 +1,19 @@
+﻿sport,n,F,M,features_with_cover,complete_cases_13,missing_features,selected
+handball,113,29,84,13,90,-,True
+judo,89,36,53,13,72,-,True
+canoe,63,21,42,13,50,-,True
+swimming,63,37,26,13,63,-,True
+volleyball,48,24,24,12,0,grip_mean,True
+soccer,90,41,49,7,14,"CMJ, DJ, DJ_PI, T_test, grip_mean, Bourban",False
+basketball,39,10,29,13,13,-,False
+modern_pentathlon,26,12,14,13,14,-,False
+track_and_field,24,13,11,13,8,-,False
+badminton,21,13,8,7,0,"CMJ, DJ, DJ_PI, T_test, grip_mean, Bourban",False
+rowing,21,21,0,13,20,-,False
+speed_skating,21,13,8,13,20,-,False
+nordic_combined,20,5,15,13,20,-,False
+gymnastics,18,0,18,13,17,-,False
+ski_jumping,18,0,18,13,17,-,False
+boxing,10,3,7,12,0,DJ_PI,False
+weightlifting,10,3,7,13,7,-,False
+wrestling,9,3,6,6,0,"sitting_height, CMJ, DJ, DJ_PI, T_test, grip_mean, Bourban",False

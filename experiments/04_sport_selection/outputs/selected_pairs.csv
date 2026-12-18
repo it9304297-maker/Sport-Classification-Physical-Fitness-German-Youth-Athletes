@@ -1,0 +1,11 @@
+sport_a,sport_b
+handball,judo
+handball,canoe
+handball,swimming
+handball,volleyball
+judo,canoe
+judo,swimming
+judo,volleyball
+canoe,swimming
+canoe,volleyball
+swimming,volleyball
