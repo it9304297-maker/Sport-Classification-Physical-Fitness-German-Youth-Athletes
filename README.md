@@ -1,0 +1,63 @@
+# 應用可解釋機器學習探討青少年運動員運動項目之關鍵體適能要素
+
+Sport classification from physical fitness in German elite young athletes — explainable machine learning
+
+本研究以 Lesinski 等人（2020）公開之德國菁英青少年運動員資料，依 Lee 等人（2024）的方法進行運動項目兩兩分類，並以 SHAP 找出區分各運動項目的關鍵體適能要素，同時比較男女選手的差異。
+
+- 研究者：葉倖妤（中國文化大學資訊管理學系）
+- 指導教授：王福星
+- 前期研究：運動科學機器學習研究之可重現性分析：以青少年運動員體適能分類為例（IMP2026）
+
+## 研究問題
+
+1. 在體適能差異較大的運動配對中，機器學習能否準確區分不同運動項目的選手？
+2. 區分各運動配對的前三項關鍵體適能要素為何？
+3. 男性與女性選手的關鍵體適能要素是否相同？
+
+## 資料
+
+Lesinski, M., Schmelcher, A., Herz, M., Puta, C., Gabriel, H., Arampatzis, A., Laube, G., Büsch, D., & Granacher, U. (2020). Maturation-, age-, and sex-specific anthropometric and physical fitness percentiles of German elite young athletes. *PLOS ONE, 15*(8), e0237423. https://doi.org/10.1371/journal.pone.0237423
+
+原始資料不放在本 repo，請依 [data/README.md](data/README.md) 下載。
+
+## 實驗紀錄
+
+每個實驗一個資料夾，內含程式 `run.py`、說明 `README.md`、輸出 `outputs/` 與執行紀錄 `run_log.txt`。
+
+| 編號 | 實驗 | 狀態 |
+| --- | --- | --- |
+| [01](experiments/01_data_cleaning) | 資料整理：13 項指標、資料品質檢查 | 完成 |
+| [02](experiments/02_pair_screening) | 篩選差異大的項目與運動配對 | 完成 |
+| [03](experiments/03_xgboost_baseline) | XGBoost 初步兩兩分類（未調參，前期分析） | 完成 |
+| 04 | 依 Lee 等人方法：六種模型、隨機搜尋調參、5 折交叉驗證 | 待執行 |
+| 05 | SHAP 前三項關鍵指標與運動相似度熱圖 | 待執行 |
+| 06 | 男女分開分析與比較 | 待執行 |
+
+## 重現步驟
+
+```bash
+pip install -r requirements.txt
+python data/download_data.py
+python experiments/01_data_cleaning/run.py
+python experiments/02_pair_screening/run.py
+python experiments/03_xgboost_baseline/run.py
+```
+
+執行環境：Python 3.13，套件版本見 `requirements.txt`。所有指令都從 repo 根目錄執行。
+
+## 可重現性設定
+
+依前期研究提出的檢核表，每個實驗都記錄：
+
+- 資料來源與樣本數，並與原論文核對
+- 資料切分方式（80/20、依運動分層）
+- 缺值處理（只用訓練資料的中位數補值）
+- 類別不平衡處理（SMOTE 只用在訓練資料）
+- 模型與超參數
+- 隨機種子（主結果 seed 42，另以 seed 1–30 檢查穩定性）
+- 評估指標與基準準確率（全部預測為多數類別）
+- 套件版本
+
+## 參考文獻
+
+Lee, Y.-H., Chang, J., Lee, J.-E., Jung, Y.-S., Lee, D., & Lee, H.-S. (2024). Essential elements of physical fitness analysis in male adolescent athletes using machine learning. *PLOS ONE, 19*(4), e0298870. https://doi.org/10.1371/journal.pone.0298870

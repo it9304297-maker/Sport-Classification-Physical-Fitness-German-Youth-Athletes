@@ -1,0 +1,42 @@
+# run: 2026-12-18T02:37Z | python 3.13.18
+                  pair      n  n_features  n_test  acc_seed42  f1_seed42  majority_baseline  acc_mean_30seeds  acc_sd_30seeds      top1           top2           top3
+    handball vs soccer 113/90          10      41       80.49       0.75              56.10             77.64            5.25  YBT_L_pm sitting_height       YBT_R_pm
+      handball vs judo 113/89          17      41       80.49       0.75              56.10             79.19            5.93 height_cm         T_test             DJ
+  handball vs swimming 113/63          17      36       94.44       0.93              63.89             95.83            2.99    T_test        Bourban       YBT_R_pl
+     handball vs canoe 113/63          17      36       88.89       0.86              63.89             88.89            4.56    T_test             DJ            BMI
+handball vs volleyball 113/48          15      33       84.85       0.76              69.70             83.94            5.91  YBT_L_pm         T_test      body_mass
+        soccer vs judo  90/89          10      36       66.67       0.67              50.00             65.09            6.51 height_cm       YBT_L_pl sitting_height
+    soccer vs swimming  90/63          10      31       77.42       0.74              58.06             80.11            8.39 body_mass       YBT_L_pl            BMI
+       soccer vs canoe  90/63          10      31       74.19       0.64              58.06             75.05            7.03 YBT_R_ant      body_mass       YBT_L_pm
+  soccer vs volleyball  90/48          10      28      100.00       1.00              64.29             94.05            5.65  YBT_L_pm      height_cm            BMI
+      judo vs swimming  89/63          17      31       90.32       0.88              58.06             91.08            4.54    T_test        Bourban            BMI
+         judo vs canoe  89/63          17      31       67.74       0.55              58.06             75.48            6.54    T_test            BMI      YBT_R_ant
+    judo vs volleyball  89/48          15      28      100.00       1.00              64.29             93.57            4.54 height_cm       YBT_L_pm          DJ_PI
+     swimming vs canoe  63/63          17      26       88.46       0.88              50.00             77.31            7.38    T_test        Bourban       YBT_R_pm
+swimming vs volleyball  63/48          15      23       95.65       0.95              56.52             95.22            5.40 height_cm         T_test        Bourban
+   canoe vs volleyball  63/48          15      23       95.65       0.95              56.52             93.62            4.67 height_cm      body_mass         T_test
+
+                   pair                                         dropped
+    handball vs soccer T_test, grip_R, grip_L, Bourban, CMJ, DJ, DJ_PI
+      handball vs judo                                               -
+  handball vs swimming                                               -
+     handball vs canoe                                               -
+handball vs volleyball                                  grip_R, grip_L
+        soccer vs judo T_test, grip_R, grip_L, Bourban, CMJ, DJ, DJ_PI
+    soccer vs swimming T_test, grip_R, grip_L, Bourban, CMJ, DJ, DJ_PI
+       soccer vs canoe T_test, grip_R, grip_L, Bourban, CMJ, DJ, DJ_PI
+  soccer vs volleyball T_test, grip_R, grip_L, Bourban, CMJ, DJ, DJ_PI
+      judo vs swimming                                               -
+         judo vs canoe                                               -
+    judo vs volleyball                                  grip_R, grip_L
+     swimming vs canoe                                               -
+swimming vs volleyball                                  grip_R, grip_L
+   canoe vs volleyball                                  grip_R, grip_L
+
+Top-1 SHAP feature counts:
+ top1
+height_cm    5
+T_test       5
+YBT_L_pm     3
+body_mass    1
+YBT_R_ant    1

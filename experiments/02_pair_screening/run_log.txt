@@ -1,0 +1,62 @@
+# run: 2026-12-18T02:37Z | python 3.13.18
+Part A - differences across the six largest sports
+        feature   n  eps2_raw        p_raw  eps2_age_sex_adjusted   p_adjusted
+        T_test 383     0.552 4.634550e-44                  0.339 8.388134e-27
+   YBT_pm_mean 441     0.355 1.257237e-32                  0.283 7.210176e-26
+   YBT_pl_mean 441     0.281 8.930810e-26                  0.217 7.911212e-20
+     height_cm 464     0.375 2.491668e-36                  0.182 1.925112e-17
+       Bourban 397     0.175 1.901725e-14                  0.150 2.334894e-12
+     body_mass 459     0.350 1.619203e-33                  0.135 7.981186e-13
+  YBT_ant_mean 441     0.107 7.127199e-10                  0.093 1.288528e-08
+sitting_height 443     0.196 5.175345e-18                  0.091 1.935491e-08
+           BMI 459     0.250 7.603481e-24                  0.073 3.674328e-07
+            DJ 409     0.157 2.433528e-13                  0.066 7.454535e-06
+     grip_mean 340     0.179 4.350177e-13                  0.038 2.214849e-03
+           CMJ 405     0.173 1.447070e-14                  0.035 2.103462e-03
+         DJ_PI 405     0.146 2.727236e-12                  0.027 8.058111e-03
+
+mean age by sport:
+             mean  std
+sport                
+canoe       12.7  0.8
+handball    14.5  1.3
+judo        13.7  1.3
+soccer      14.6  1.4
+swimming    12.8  1.5
+volleyball  16.6  1.2
+
+Part B - 78 pairs of the 13 sports with >= 20 athletes, top 15 (raw)
+                               pair  n_a  n_b  age_gap  mean_diff_raw  mean_diff_adjusted  n_features_raw
+       volleyball vs speed_skating   48   21      3.8           1.46                0.67              12
+              soccer vs volleyball   90   48      2.0           1.39                0.96               7
+  track_and_field vs speed_skating   24   21      3.4           1.33                0.51              13
+               canoe vs volleyball   63   48      3.9           1.27                0.50              12
+            swimming vs volleyball   63   48      3.8           1.26                0.50              12
+     volleyball vs nordic_combined   48   20      3.6           1.24                0.62              12
+           volleyball vs badminton   48   21      1.9           1.15                0.85               7
+          canoe vs track_and_field   63   24      3.5           1.14                0.45              13
+track_and_field vs nordic_combined   24   20      3.1           1.14                0.71              13
+       swimming vs track_and_field   63   24      3.4           1.11                0.43              13
+                judo vs volleyball   89   48      2.9           1.05                0.53              12
+              volleyball vs rowing   48   21      3.7           1.05                0.36              12
+modern_pentathlon vs speed_skating   26   21      3.5           1.00                0.42              13
+         handball vs speed_skating  113   21      1.7           0.99                0.63              13
+         track_and_field vs rowing   24   21      3.3           0.97                0.79              13
+
+top 15 after age/sex adjustment
+                               pair  n_a  n_b  age_gap  mean_diff_raw  mean_diff_adjusted  n_features_raw
+                  soccer vs rowing   90   21      1.7           0.46                1.15               7
+               rowing vs badminton   21   21      1.8           0.39                0.99               7
+              soccer vs volleyball   90   48      2.0           1.39                0.96               7
+           volleyball vs badminton   48   21      1.9           1.15                0.85               7
+           rowing vs speed_skating   21   21      0.1           0.71                0.84              13
+         track_and_field vs rowing   24   21      3.3           0.97                0.79              13
+       soccer vs modern_pentathlon   90   26      1.8           0.91                0.79               7
+                handball vs soccer  113   90      0.1           0.68                0.74               7
+              soccer vs basketball   90   39      0.1           0.68                0.72               7
+       modern_pentathlon vs rowing   26   21      3.5           0.73                0.71              13
+track_and_field vs nordic_combined   24   20      3.1           1.14                0.71              13
+   volleyball vs modern_pentathlon   48   26      0.3           0.58                0.69              12
+                soccer vs swimming   90   63      1.8           0.44                0.67               7
+       volleyball vs speed_skating   48   21      3.8           1.46                0.67              12
+     handball vs modern_pentathlon  113   26      1.9           0.33                0.66              13
