@@ -31,9 +31,9 @@ Lesinski, M., Schmelcher, A., Herz, M., Puta, C., Gabriel, H., Arampatzis, A., L
 | [07](experiments/07_lee_six_models) | 依 Lee 等人方法：六種模型、調參、SHAP 前三項、相似度熱圖 | 完成 |
 | [08](experiments/08_lee_six_models_12_items) | 同實驗 07，10 組統一使用 12 項（不含握力） | 完成 |
 | [09](experiments/09_xgboost_feature_importance) | XGBoost 特徵重要性，與 SHAP 對照 | 完成 |
-| 10 | 多個隨機種子檢查結果穩定性 | 待執行 |
-| 11 | 男女分開分析與比較 | 待執行 |
-| 12 | 年齡與成熟度校正 | 待執行 |
+| [10](experiments/10_stability) | 結果穩定性：重複交叉驗證、30 個隨機種子、置換檢定 | 完成 |
+| [11](experiments/11_sex_separated) | 男女分開分析與比較 | 完成 |
+| [12](experiments/12_age_maturity) | 年齡與成熟度校正 | 完成 |
 
 ## 重現步驟
 
@@ -49,6 +49,9 @@ python experiments/06_all_18_sports/run.py
 python experiments/07_lee_six_models/run.py
 python experiments/08_lee_six_models_12_items/run.py
 python experiments/09_xgboost_feature_importance/run.py
+python experiments/10_stability/run.py
+python experiments/11_sex_separated/run.py
+python experiments/12_age_maturity/run.py
 ```
 
 執行環境：Python 3.13，套件版本見 `requirements.txt`。所有指令都從 repo 根目錄執行。

@@ -1,0 +1,11 @@
+﻿pair,exp08_top3,seeds_in_top3,most_frequent_3
+canoe vs swimming,"YBT_pl_mean, Bourban, T_test",24 / 28 / 30,"T_test, Bourban, YBT_pl_mean"
+canoe vs volleyball,"height_cm, YBT_pm_mean, body_mass",30 / 11 / 20,"height_cm, T_test, body_mass"
+handball vs canoe,"T_test, body_mass, BMI",30 / 25 / 8,"T_test, body_mass, YBT_pm_mean"
+handball vs judo,"height_cm, T_test, DJ",30 / 28 / 6,"height_cm, T_test, YBT_pm_mean"
+handball vs swimming,"T_test, Bourban, DJ",30 / 30 / 12,"Bourban, T_test, DJ"
+handball vs volleyball,"YBT_ant_mean, YBT_pm_mean, body_mass",14 / 29 / 15,"YBT_pm_mean, height_cm, body_mass"
+judo vs canoe,"BMI, T_test, YBT_pl_mean",30 / 30 / 2,"BMI, T_test, height_cm"
+judo vs swimming,"T_test, Bourban, YBT_pm_mean",30 / 30 / 21,"Bourban, T_test, YBT_pm_mean"
+judo vs volleyball,"height_cm, Bourban, DJ_PI",30 / 13 / 20,"height_cm, YBT_pm_mean, DJ_PI"
+swimming vs volleyball,"height_cm, T_test, Bourban",28 / 29 / 25,"T_test, height_cm, Bourban"
