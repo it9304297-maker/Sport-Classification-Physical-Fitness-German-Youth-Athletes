@@ -1,0 +1,11 @@
+﻿pair,raw,age,maturity
+canoe vs swimming,"T_test, Bourban, YBT_pl_mean","T_test, Bourban, YBT_pl_mean","T_test, YBT_pl_mean, Bourban"
+canoe vs volleyball,"height_cm, body_mass, T_test","sitting_height, Bourban, CMJ","sitting_height, Bourban, YBT_ant_mean"
+handball vs canoe,"T_test, body_mass, DJ","T_test, height_cm, DJ","T_test, body_mass, Bourban"
+handball vs judo,"height_cm, T_test, YBT_pm_mean","height_cm, YBT_pm_mean, T_test","height_cm, YBT_pm_mean, BMI"
+handball vs swimming,"T_test, Bourban, DJ","T_test, body_mass, Bourban","T_test, body_mass, Bourban"
+handball vs volleyball,"YBT_pm_mean, height_cm, YBT_ant_mean","DJ, body_mass, CMJ","DJ, YBT_ant_mean, CMJ"
+judo vs canoe,"T_test, BMI, Bourban","T_test, Bourban, BMI","T_test, height_cm, Bourban"
+judo vs swimming,"T_test, Bourban, YBT_pm_mean","T_test, Bourban, height_cm","T_test, Bourban, height_cm"
+judo vs volleyball,"height_cm, DJ_PI, YBT_pm_mean","height_cm, body_mass, sitting_height","sitting_height, CMJ, body_mass"
+swimming vs volleyball,"T_test, height_cm, Bourban","body_mass, sitting_height, T_test","sitting_height, DJ, Bourban"

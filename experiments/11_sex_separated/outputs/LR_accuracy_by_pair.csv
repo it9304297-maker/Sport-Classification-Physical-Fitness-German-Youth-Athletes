@@ -1,0 +1,11 @@
+﻿pair,all,female,male
+canoe vs swimming,80.86,79.98,76.58
+canoe vs volleyball,93.51,100.0,98.49
+handball vs canoe,88.25,91.4,82.21
+handball vs judo,74.89,82.92,76.99
+handball vs swimming,96.98,98.92,94.0
+handball vs volleyball,83.28,83.47,91.79
+judo vs canoe,79.82,77.47,79.16
+judo vs swimming,92.56,89.97,92.78
+judo vs volleyball,93.28,93.33,97.28
+swimming vs volleyball,96.29,98.19,98.8

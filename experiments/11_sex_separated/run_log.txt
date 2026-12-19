@@ -1,0 +1,95 @@
+athletes per sport and sex
+ sex          F   M  all
+sport                  
+canoe       21  42   63
+handball    29  84  113
+judo        36  53   89
+swimming    37  26   63
+volleyball  24  24   48 
+
+all    handball vs judo n=202 30s
+all    handball vs canoe n=176 52s
+all    handball vs swimming n=176 80s
+all    handball vs volleyball n=161 109s
+all    judo vs canoe n=152 134s
+all    judo vs swimming n=152 165s
+all    judo vs volleyball n=137 188s
+all    canoe vs swimming n=126 208s
+all    canoe vs volleyball n=111 227s
+all    swimming vs volleyball n=111 247s
+female handball vs judo n=65 267s
+female handball vs canoe n=50 285s
+female handball vs swimming n=66 319s
+female handball vs volleyball n=53 356s
+female judo vs canoe n=57 386s
+female judo vs swimming n=73 429s
+female judo vs volleyball n=60 455s
+female canoe vs swimming n=58 481s
+female canoe vs volleyball n=45 507s
+female swimming vs volleyball n=61 533s
+male   handball vs judo n=137 574s
+male   handball vs canoe n=126 608s
+male   handball vs swimming n=110 652s
+male   handball vs volleyball n=108 697s
+male   judo vs canoe n=95 731s
+male   judo vs swimming n=79 778s
+male   judo vs volleyball n=77 806s
+male   canoe vs swimming n=68 834s
+male   canoe vs volleyball n=66 862s
+male   swimming vs volleyball n=50 887s
+
+Mean accuracy over 10 pairs (%), 10x5 repeated CV
+ group         all  female   male
+model                           
+LR          87.97   89.56  88.81
+SVM         87.48   88.92  89.43
+ElasticNet  88.28   89.72  89.43
+ANN         87.12   87.80  88.53
+RF          87.08   88.23  88.90
+XGBoost     87.38   86.55  88.20
+
+LR accuracy per pair (%)
+ group                     all  female   male
+pair                                        
+canoe vs swimming       80.86   79.98  76.58
+canoe vs volleyball     93.51  100.00  98.49
+handball vs canoe       88.25   91.40  82.21
+handball vs judo        74.89   82.92  76.99
+handball vs swimming    96.98   98.92  94.00
+handball vs volleyball  83.28   83.47  91.79
+judo vs canoe           79.82   77.47  79.16
+judo vs swimming        92.56   89.97  92.78
+judo vs volleyball      93.28   93.33  97.28
+swimming vs volleyball  96.29   98.19  98.80
+
+XGBoost SHAP top 3
+                   pair                                  all                            female                           male  n_same_female_male
+     canoe vs swimming         T_test, Bourban, YBT_pl_mean            DJ, Bourban, body_mass     YBT_pl_mean, T_test, DJ_PI                   0
+   canoe vs volleyball         height_cm, body_mass, T_test body_mass, height_cm, YBT_pm_mean   height_cm, T_test, body_mass                   2
+     handball vs canoe                T_test, body_mass, DJ                 T_test, DJ, DJ_PI T_test, YBT_pl_mean, height_cm                   1
+      handball vs judo       height_cm, T_test, YBT_pm_mean           T_test, YBT_pm_mean, DJ       height_cm, T_test, DJ_PI                   1
+  handball vs swimming                  T_test, Bourban, DJ            T_test, BMI, body_mass     T_test, Bourban, height_cm                   1
+handball vs volleyball YBT_pm_mean, height_cm, YBT_ant_mean         height_cm, CMJ, body_mass      body_mass, height_cm, CMJ                   3
+         judo vs canoe                 T_test, BMI, Bourban         T_test, CMJ, YBT_ant_mean       T_test, BMI, YBT_pl_mean                   1
+      judo vs swimming         T_test, Bourban, YBT_pm_mean              T_test, Bourban, BMI           T_test, Bourban, BMI                   3
+    judo vs volleyball        height_cm, DJ_PI, YBT_pm_mean height_cm, YBT_pm_mean, body_mass    height_cm, body_mass, DJ_PI                   2
+swimming vs volleyball           T_test, height_cm, Bourban      T_test, height_cm, body_mass   body_mass, T_test, height_cm                   3
+
+mean overlap female vs male: 1.7 of 3
+
+items in a top 3 (count over 10 pairs)
+ group         all  female  male
+feature                        
+T_test          8       6     8
+height_cm       5       4     7
+Bourban         5       2     2
+YBT_pm_mean     4       3     0
+DJ              2       3     0
+body_mass       2       6     4
+BMI             1       2     2
+YBT_ant_mean    1       1     0
+DJ_PI           1       1     3
+YBT_pl_mean     1       0     3
+CMJ             0       2     1
+
+total time 887s
